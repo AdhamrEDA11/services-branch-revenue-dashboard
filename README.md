@@ -1,10 +1,14 @@
-[![The cover of the Services revenue dashboard case study](images/00-cover.png)](docs/case-study.pdf)
+[![The cover of the Services Branch Analysis & Design document](images/00-analysis-and-design.png)](docs/analysis-and-design.pdf)
 
-**[Read the case study (PDF)](docs/case-study.pdf)** · 8 pages, with the model, the numbers and the review
+**[Read the Analysis & Design document (PDF)](docs/analysis-and-design.pdf)** · 28 pages, with the analysis, the model and its two relationships, the page visual by visual, and how each figure was validated
 
 # Services revenue dashboard
 
 A services business bills hours against four regional branches. This project puts those service records into a SQL Server database, models them in Power BI, and reports revenue on a single page: four cards and charts that answer who buys, which region earns, which department earns, and how the money moves through the year.
+
+[![The cover of the Services revenue dashboard case study](images/00-cover.png)](docs/case-study.pdf)
+
+**[Read the case study (PDF)](docs/case-study.pdf)** · 8 pages, with the model, the numbers and the review
 
 ## At a glance
 
@@ -14,13 +18,15 @@ A services business bills hours against four regional branches. This project put
 | **Billed hours** | 217K |
 | **Branches** | 4: Americas, Emea, Apac, Europe |
 | **Departments** | 5, from Audit to Legal |
-| **Model** | 2 tables and a date table, one relationship |
-| **Report** | 1 page, 10 visuals, 3 measures |
+| **Model** | 2 tables and a date table, two relationships |
+| **Report** | 1 page, 11 visuals, 3 measures |
 
 ## What is in this repository
 
 | Path | What it is |
 | --- | --- |
+| `images/00-analysis-and-design.png` | The cover of the Analysis & Design document |
+| `docs/analysis-and-design.pdf` | The Analysis & Design document, 28 pages |
 | `images/00-cover.png` | The cover of the case study |
 | `docs/case-study.pdf` | Eight-page case study: the model, the page, the numbers, the review |
 | `docs/data-dictionary.md` | Every column in both tables, what it holds, and the three measures |
@@ -40,7 +46,7 @@ The report is one page and the model is two tables. That is the whole project, a
 
 ### The model
 
-Two tables, one relationship, one date table.
+Two tables, two relationships, one date table.
 
 `Branch_data` holds the four branches. `Branch_ID` is the key, two characters: `AM` United States Americas, `AP` China Apac, `EA` Nigeria Emea, `EM` United Kingdom Europe.
 
@@ -52,7 +58,7 @@ The full column list, with types and what each column holds, is in [`docs/data-d
 
 ### The report
 
-One page, ten visuals, three measures.
+One page, eleven visuals, three measures.
 
 ![The Services revenue dashboard](images/01-dashboard.png)
 

@@ -19,7 +19,7 @@ A services business bills hours against four regional branches. This project put
 | **Branches** | 4: Americas, Emea, Apac, Europe |
 | **Departments** | 5, from Audit to Legal |
 | **Model** | 2 tables and a date table, two relationships |
-| **Report** | 1 page, 11 visuals, 3 measures |
+| **Report** | 1 page, 10 visuals, 3 measures |
 
 ## What is in this repository
 
@@ -58,7 +58,7 @@ The full column list, with types and what each column holds, is in [`docs/data-d
 
 ### The report
 
-One page, eleven visuals, three measures.
+One page, ten visuals, three measures.
 
 ![The Services revenue dashboard](images/01-dashboard.png)
 

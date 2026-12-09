@@ -93,8 +93,11 @@ distrust the rest of the page.
 ## What the report does well
 
 Worth saying, because the review above is long: the two-table model is the right shape for this
-data, the single relationship is correct and single-directional, a proper date table drives the
-month and quarter slicers rather than date columns being cut in DAX, the revenue column is stored
-consistently across every row visible in the sample, and the page answers four different questions
-(how much, who, where, when) without a second tab. For a one-page report over two tables, the
-foundation is sound. The defects are presentation and model hygiene, not structure.
+data, both relationships are correct and single-directional, Branch_data into Services_data on
+branch_id and Table Date into Services_data on service_date, so a filter on either lookup
+reaches the fact table and nothing filters back, a calculated date table drives the month and
+quarter slicers rather than date columns being cut in DAX, though it is built from the fact
+dates rather than a fixed calendar and is not marked as a date table, the revenue column is
+stored consistently across every row visible in the sample, and the page answers four different
+questions (how much, who, where, when) without a second tab. For a one-page report over two
+tables, the foundation is sound. The defects are presentation and model hygiene, not structure.

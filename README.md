@@ -134,3 +134,7 @@ Every figure in this repository is read off the report page and the query result
 ---
 
 Adham Reda · data analyst · SQL Server, Power BI, DAX
+
+---
+
+Code in this repository is [MIT licensed](LICENSE). The written documents and images are © 2026 Adham Reda.

@@ -10,6 +10,18 @@ A services business bills hours against four regional branches. This project put
 
 **[Read the case study (PDF)](docs/case-study.pdf)** · 8 pages, with the model, the numbers and the review
 
+![The one-page report: four cards and four charts over 217K billed hours.](images/01-dashboard.png)
+
+*The one-page report: four cards and four charts over 217K billed hours.*
+
+**The question.** Who buys, which region earns, which department earns, and how does the money move through the year?
+
+**What it found.**
+- Total revenue is 195.32M across 217K billed hours, and Europe is 37.73% of it while the other three regions sit between 12.34% and 24.97%.
+- The five departments sit inside one percent of each other, so the department chart says flat and nothing more.
+
+**Running it.** The SQL Server scripts are in `sql/` and run in order; the Power BI file is not published here, and the page is documented visual by visual in the README.
+
 ## At a glance
 
 | | |

@@ -14,6 +14,9 @@ A services business bills hours against four regional branches. This project put
 
 *The one-page report: four cards and four charts over 217K billed hours.*
 
+**Dashboard PDF:** [`dashboard/Services-Branch-Dashboard.pdf`](dashboard/Services-Branch-Dashboard.pdf) · Static PDF of the 1-page Power BI report, exported 11 December 2026.
+
+
 **The question.** Who buys, which region earns, which department earns, and how does the money move through the year?
 
 **What it found.**
